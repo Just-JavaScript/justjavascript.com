@@ -10,7 +10,7 @@
     "build": "NODE_OPTIONS='--openssl-legacy-provider --require ./scripts/no-native-fetch.cjs' next build",
     "build:data": "node ./data/cache-json-data.js -p",
     "build:data:dev": "node ./data/cache-json-data.js",
-    "postinstall": "cp -r ./node_modules/@excalidraw/excalidraw/dist/excalidraw-assets ./public/",
+    "postinstall": "assets=./node_modules/@excalidraw/excalidraw/dist/excalidraw-assets && cp \"$assets\"/*.js \"$assets\"/*.txt \"$assets\"/Cascadia.woff2 ./public/excalidraw-assets/",
     "postbuild": "NODE_ENV=production next-sitemap",
     "build:style": "tailwind build styles/index.css -o styles/output.css",
     "start": "NODE_OPTIONS='--require ./scripts/no-native-fetch.cjs' next start",
