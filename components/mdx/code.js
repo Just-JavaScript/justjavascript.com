@@ -26,7 +26,7 @@ const Code = ({children, codeString, className = 'language-js', ...props}) => {
               borderRadius: 5,
               marginBottom: '1.25rem',
               overflowX: 'auto',
-              fontFamily: '"Adelle Mono", monospace',
+              fontFamily: '"Red Hat Mono", monospace',
             }}
           >
             {tokens.map((line, i) => (

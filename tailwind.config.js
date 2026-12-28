@@ -22,9 +22,9 @@ module.exports = {
         print: { raw: 'print' },
       },
       fontFamily: {
-        sans: ['Adelle Sans', ...defaultTheme.fontFamily.sans],
-        serif: ['Recoleta', ...defaultTheme.fontFamily.serif],
-        mono: ['Adelle Mono', ...defaultTheme.fontFamily.mono],
+        sans: ['Open Sans', ...defaultTheme.fontFamily.sans],
+        serif: ['Fraunces', ...defaultTheme.fontFamily.serif],
+        mono: ['Red Hat Mono', ...defaultTheme.fontFamily.mono],
       },
       lineHeight: {
         tighter: 1.2,
@@ -46,6 +46,7 @@ module.exports = {
       typography: (theme) => ({
         DEFAULT: {
           css: {
+            maxWidth: '37.25em',
             fontFamily: theme('fontFamily.sans').join(', '),
             fontSize: theme('fontSize.base'),
             color: theme('colors.black'),

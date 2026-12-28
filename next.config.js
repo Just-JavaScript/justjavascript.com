@@ -34,6 +34,13 @@ module.exports = withPlugins(
     withSvgr,
     withImages(),
     withMDX({
+      webpack(config) {
+        config.module.rules.push({
+          test: /@excalidraw\/excalidraw\/dist\/excalidraw\..*\.js$/,
+          use: require.resolve('./scripts/sketch-font-loader.cjs'),
+        })
+        return config
+      },
       pageExtensions: ['js', 'jsx', 'md', 'mdx'],
     }),
   ],
