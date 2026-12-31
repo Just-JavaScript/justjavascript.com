@@ -204,14 +204,6 @@ const credits = [
       'Ian did back-end development and infrastructure work, including the eCommerce components, authorization routes, and quiz functionality.',
   },
   {
-    name: 'Lauro Silva',
-    byline: 'Learner review coordination',
-    twitter: 'laurosilvacom',
-    image: '/team/lauro-silva.jpg',
-    description:
-      'Lauro coordinated inviting learners to test content, gathered and documented the feedback to identify any UX and quality control issues for the team to address before the launch.',
-  },
-  {
     name: 'Taylor Bell',
     byline: 'Writing, editing, planning support',
     twitter: 'taylorbell',
